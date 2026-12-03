@@ -9,7 +9,7 @@
 | 2 | [02-commands.md](02-commands.md) | **슬래시 명령어 전체 정리** (⭐ 자주 쓰는 것 표시) |
 | 3 | [03-shortcuts.md](03-shortcuts.md) | 키보드 단축키, `!` `@` 같은 입력 기호 |
 | 4 | [04-claude-md.md](04-claude-md.md) | **CLAUDE.md 쓰는 법** + 템플릿 |
-| 5 | [05-remote-control.md](05-remote-control.md) | `/remote-control`: 폰·브라우저에서 내 PC 세션 이어서 쓰기 |
+| 5 | [📂 commands/](commands/README.md) | **명령어 상세 9편**: 컨텍스트, 되감기, plan·goal·loop, 병렬, 리뷰·PR, 설정, 확장, remote-control, 사용량 |
 | 6 | [06-extend.md](06-extend.md) | 확장 기능: MCP, 스킬, 서브에이전트, 훅, 플러그인 |
 | 7 | [07-tools.md](07-tools.md) | 같이 쓰면 좋은 툴 종류·추천 |
 | 8 | [08-orca.md](08-orca.md) | **Orca**로 여러 에이전트 병렬로 굴리기 |
