@@ -12,3 +12,9 @@
 
 ## 기록 형식
 `07-work-cases/_TEMPLATE.md`와 같은 형식으로: **문제 → 방법 → 결과 → 배운 점**
+
+## 📄 노트
+| 파일 | 내용 |
+|---|---|
+| [01-ai-secretary.md](01-ai-secretary.md) | AI 비서: 캘린더 설계, 규칙, 실제 사례 |
+| [02-github-and-docs.md](02-github-and-docs.md) | 공부 레포 운영, 문서·회의 자동화 |
