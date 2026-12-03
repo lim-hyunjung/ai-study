@@ -11,6 +11,7 @@ AI를 **이해하고, 잘 시키고, 일과 서비스에 붙이는** 과정을 �
 | [`05-productivity`](05-productivity) | 업무·일상 자동화: 캘린더, 문서, 깃허브 관리 |
 | [`06-creative-ai`](06-creative-ai) | 이미지·영상 생성 AI, 캐릭터 일관성, 숏폼 워크플로 |
 | [`07-work-cases`](07-work-cases) | **실무에서 AI를 어떻게 썼는지** 사례 정리 (일반화 버전) |
+| [`08-claude-code`](08-claude-code) | ⭐ **Claude Code** 사용법: 명령어, CLAUDE.md, Remote Control, 툴, Orca |
 | [`daily`](daily) | 매일 써본 것, 잘 된 것, 안 된 것 |
 
 ## 규칙
