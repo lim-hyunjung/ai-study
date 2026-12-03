@@ -13,3 +13,10 @@
 
 ## ⚠️ 주의
 - API 키는 **절대 깃허브에 올리지 않기** (`.env`, 환경변수 사용, `.gitignore` 확인)
+
+## 📄 노트
+| 파일 | 내용 |
+|---|---|
+| [01-api-basics.md](01-api-basics.md) | API 요청·응답 구조, 키 관리, 비용 |
+| [02-spring-boot.md](02-spring-boot.md) | Spring Boot에서 AI API 호출 코드 |
+| [03-streaming-and-rag.md](03-streaming-and-rag.md) | Vue 스트리밍, RAG 기초, 사이드 프로젝트 아이디어 |
