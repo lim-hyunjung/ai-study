@@ -26,3 +26,5 @@
 
 ## 파일
 - [`_TEMPLATE.md`](_TEMPLATE.md) — 사례 작성 템플릿
+- [`01-ai-secretary.md`](01-ai-secretary.md) — 사례 01. AI 비서로 일정·업무·공부 관리
+- [`02-incident-analysis.md`](02-incident-analysis.md) — 사례 02. 장애 로그 분석·보고서 정리
