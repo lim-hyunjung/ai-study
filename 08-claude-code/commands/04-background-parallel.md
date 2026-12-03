@@ -39,7 +39,7 @@
 claude --worktree fix-timeout      # 별도 작업 폴더+브랜치에서 세션
 claude --worktree feat-date-filter
 ```
-- 세션마다 독립 폴더라 **파일 충돌 없음**. 관리가 번거로우면 Orca (→ [../08-orca.md](../08-orca.md))
+- 세션마다 독립 폴더라 **파일 충돌 없음**. 관리가 번거로우면 Orca (→ [../07-orca.md](../07-orca.md))
 
 ## 언제 뭘 쓰나
 | 상황 | 명령 |
