@@ -19,3 +19,10 @@
 - 프롬프트: (본문)
 - 결과: 잘 된 점 / 아쉬운 점
 ```
+
+## 📄 노트
+| 파일 | 내용 |
+|---|---|
+| [01-structure.md](01-structure.md) | 5칸 구조, Before/After |
+| [02-techniques.md](02-techniques.md) | 예시·단계·구분자 등 기법 |
+| [prompts.md](prompts.md) | 📝 실제로 잘 먹힌 프롬프트 모음 |
