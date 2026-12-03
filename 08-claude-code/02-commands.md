@@ -121,6 +121,6 @@
 | `/import` | Codex·Gemini CLI·Cursor 설정 가져오기 |
 
 ## 나만의 명령 만들기
-`.claude/skills/<이름>/SKILL.md` 를 만들면 `/<이름>` 으로 쓸 수 있다. (→ [06-extend.md](06-extend.md))
+`.claude/skills/<이름>/SKILL.md` 를 만들면 `/<이름>` 으로 쓸 수 있다. (→ [05-extend.md](05-extend.md))
 
 > 출처: [Commands 공식 문서](https://code.claude.com/docs/en/commands) — 버전마다 추가·삭제되니 `/help`로 확인

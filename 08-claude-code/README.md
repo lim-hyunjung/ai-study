@@ -5,15 +5,15 @@
 
 | # | 파일 | 내용 |
 |---|---|---|
+| 📂 | [commands/](commands/README.md) | **명령어 상세 9편**: 컨텍스트, 되감기, plan·goal·loop, 병렬, 리뷰·PR, 설정, 확장, remote-control, 사용량 |
 | 1 | [01-getting-started.md](01-getting-started.md) | 설치, 실행 방법, 기본 사용 흐름, 권한 모드 |
-| 2 | [02-commands.md](02-commands.md) | **슬래시 명령어 전체 정리** (⭐ 자주 쓰는 것 표시) |
+| 2 | [02-commands.md](02-commands.md) | **슬래시 명령어 한 장 요약** (⭐ 자주 쓰는 것 표시) |
 | 3 | [03-shortcuts.md](03-shortcuts.md) | 키보드 단축키, `!` `@` 같은 입력 기호 |
 | 4 | [04-claude-md.md](04-claude-md.md) | **CLAUDE.md 쓰는 법** + 템플릿 |
-| 5 | [📂 commands/](commands/README.md) | **명령어 상세 9편**: 컨텍스트, 되감기, plan·goal·loop, 병렬, 리뷰·PR, 설정, 확장, remote-control, 사용량 |
-| 6 | [06-extend.md](06-extend.md) | 확장 기능: MCP, 스킬, 서브에이전트, 훅, 플러그인 |
-| 7 | [07-tools.md](07-tools.md) | 같이 쓰면 좋은 툴 종류·추천 |
-| 8 | [08-orca.md](08-orca.md) | **Orca**로 여러 에이전트 병렬로 굴리기 |
-| 9 | [09-workflow-tips.md](09-workflow-tips.md) | 실전 워크플로·팁 모음 |
+| 5 | [05-extend.md](05-extend.md) | 확장 기능: MCP, 스킬, 서브에이전트, 훅, 플러그인 |
+| 6 | [06-tools.md](06-tools.md) | 같이 쓰면 좋은 툴 종류·추천 |
+| 7 | [07-orca.md](07-orca.md) | **Orca**로 여러 에이전트 병렬로 굴리기 |
+| 8 | [08-workflow-tips.md](08-workflow-tips.md) | 실전 워크플로·팁 모음 |
 
 ## 30초 요약
 ```
